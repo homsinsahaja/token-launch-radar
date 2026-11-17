@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied value</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#board">Skip to the board</a>
+<div class="shell">
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true"></span><span class="brand-name">TOKEN RADAR</span></div>
+    <div class="top-meta"><span id="meta-asof"></span><span>DefiLlama protocol index</span><span id="meta-model"></span></div>
+  </header>
+
+  <section class="lede">
+    <div>
+      <h1 id="headline">Pre-token protocols, ranked by what a launch would be worth</h1>
+      <p>The watchlist is the floor: every protocol with at least $50M of TVL and no token on record.
+      The early radar ranks the whole rankable universe below and above that floor — every pre-token
+      protocol the snapshot can score. Implied value is a model, not a promise: it never says whether
+      or when a token is issued.</p>
+    </div>
+    <div class="facts" id="facts"></div>
+  </section>
+
+  <section class="modelstrip" aria-label="The model">
+    <div class="model-formula" id="model-formula"></div>
+    <p class="model-note" id="model-note"></p>
+  </section>
+
+  <main id="board" tabindex="-1" aria-busy="true">
+    <div id="controls"></div>
+    <div id="detail"></div>
+    <div id="table"></div>
+  </main>
+
+  <section class="method" aria-label="How the radar works">
+    <h2>How the radar works</h2>
+    <div class="method-grid">
+      <div>
+        <h3>1 · The universe</h3>
+        <p>758 protocols from the DefiLlama index, snapshot 2026-11-14. A protocol records no token when
+        the index carries no market cap, no CoinGecko id and no symbol for it. Versioned pools and
+        exchanges are set aside. 289 protocols can be ranked; 24 live-token protocols are shown
+        separately at their market values.</p>
+      </div>
+      <div>
+        <h3>2 · The value model</h3>
+        <p>Implied value starts at a quarter of TVL, then moves with 7-day growth, with age (older
+        protocols hold value better), with chain breadth, and with launch plausibility: a bridge, a
+        staking receipt or a wrapped-BTC product is an asset that already trades, so its launch is
+        discounted hard. The page recomputes every row from the snapshot figures, so the number on
+        the board is the number the model gives.</p>
+      </div>
+      <div>
+        <h3>3 · The farm plan</h3>
+        <p>Every row carries seven steps derived from its own record — its category, its chains, its
+        TVL tier, its age and its momentum: the position to open, a second qualifying action, the
+        weekly cadence, the hold, and the claim rules. Costs and times are stated on every step.
+        Never pay to claim; claim only from the link the protocol itself publishes.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>Snapshot 2026-11-14 · DefiLlama protocol index · Static page, no network: every byte it shows
+    ships with the page. “Records no token” means the snapshot carries no token for the protocol —
+    it is not a claim that no token exists or will ever be issued.</p>
+  </footer>
+</div>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
